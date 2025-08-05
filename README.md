@@ -51,21 +51,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-### 4. (Optional) Streamlit Theme
-
-You can customize the theme in `.streamlit/config.toml`:
-
-```toml
-[theme]
-primaryColor="#5C6BC0"
-backgroundColor="#FAFAFA"
-secondaryBackgroundColor="#F0F0F0"
-textColor="#212121"
-font="sans serif"
-```
-
----
-
 ## Project Structure
 
 ```
@@ -86,19 +71,6 @@ font="sans serif"
 - **Palette:** Easily change colors in `app.py` and `.streamlit/config.toml`.
 - **AI Model:** Swap out the AI summarization backend in `ai_analyzer.py` for other models if you wish.
 - **Features:** Add tagging, export, calendar view, or authentication as you need.
-
----
-
-## Contributing
-
-Pull requests are welcome!  
-Feel free to open issues for feature requests or bug reports.
-
----
-
-## License
-
-MIT
 
 ---
 
