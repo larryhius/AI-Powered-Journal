@@ -25,7 +25,8 @@ A clean, minimal, and elegant journaling app built with **Streamlit**. Write dai
 
 ## Screenshots
 
-> *(Add screenshots of your app’s main screens here for a better first impression!)*
+<img width="1919" height="703" alt="image" src="https://github.com/user-attachments/assets/fbd207fe-b917-4bc0-bd57-bf85f189d6df" />
+
 
 ---
 
