@@ -74,4 +74,3 @@ streamlit run app.py
 
 ---
 
-**Made with ❤️ using [Streamlit](https://streamlit.io/) and AI.**
